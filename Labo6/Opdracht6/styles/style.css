@@ -1,0 +1,17 @@
+.checklist {
+    list-style: none;
+    padding-left: 0;
+}
+
+.checklist li {
+    background-image: url("../images/unchecked-checkbox.jpg");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 20px 20px;
+    padding-left: 30px;
+    margin-bottom: 10px;
+}
+
+.checklist li.checked {
+    background-image: url("../images/checked-checkbox.jpg");
+}
