@@ -1,0 +1,39 @@
+table {
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border: 2px solid #333;
+}
+
+th, td {
+    border: 1px dotted #777;
+    padding: 8px 12px;
+    width: 30px;
+    height: 30px;
+}
+
+th.maand-titel {
+    background-color: rgb(170, 170, 200);
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
+
+tr.dagen-kop th {
+    background-color: rgb(35, 37, 70);
+    color: rgb(200, 190, 240);
+}
+
+tbody tr td:first-child,
+tbody tr td:last-child {
+    background-color: rgb(255, 220, 220);
+}
+
+.andere-maand {
+    color: grey;
+    background-color: lightgrey;
+}
+
+tbody tr td.feestdag {
+    background-color: rgb(250, 120, 120);
+}

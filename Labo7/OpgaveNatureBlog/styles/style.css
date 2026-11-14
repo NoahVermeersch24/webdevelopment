@@ -1,0 +1,63 @@
+/* Algemene instellingen */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+    background-color: white;
+}
+
+/* Header */
+header.navbar {
+    height: 90px;
+    background-image: url("../header.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+    padding: 5px 10px;
+}
+
+/* Navigatie */
+nav {
+    background-color: #444;
+    padding: 6px;
+}
+
+nav a {
+    color: #00ff66;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Artikels */
+article {
+    background-color: #eeeeee;
+    margin: 4px 5px;
+    padding: 5px;
+}
+
+article h2 {
+    color: #444;
+    font-size: 24px;
+    text-decoration: underline;
+}
+
+article p {
+    font-size: 13px;
+}
+
+/* Meer-link */
+article a {
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    font-size: 13px;
+}
