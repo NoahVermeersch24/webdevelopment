@@ -1,0 +1,92 @@
+
+/* Algemene instellingen */
+body {
+    margin: 30px;
+    color: #444444;
+}
+
+/* Wrapper */
+#wrapper {
+    width: 100%;
+}
+
+/* Header */
+header {
+    text-align: center;
+}
+
+#imgHeader {
+    width: 270px;
+}
+
+/* Rechterkolom */
+#elixirs {
+    float: right;
+    width: 25%;
+    border: 2px solid #75cece;
+    padding: 10px;
+    margin-left: 20px;
+    text-align: center;
+}
+
+/* Linkerkolom */
+#content {
+    width: 70%;
+}
+
+/* Titels */
+#content h1,
+#content h2 {
+    color: #007e7e;
+}
+
+/* Gekleurd tekstblok */
+.color {
+    background-color: #a7cece;
+    padding: 20px;
+    border: 1px dotted white;
+    margin: 30px;
+}
+
+/* Weekly Specials */
+#elixirs h1 {
+    font-size: 16px;
+}
+
+#elixirs h2 {
+    color: #d14b5b;
+    font-size: 14px;
+}
+
+#elixirs p {
+    font-size: 12px;
+}
+
+/* Afbeeldingen */
+#elixirs img {
+    width: auto;
+}
+
+/* Footer */
+footer {
+    clear: both;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+aside#elixirs {
+    width: 30%;
+    float: right;
+    box-sizing: border-box;
+    border: 3px solid #7acece;
+    background-image: url("../images/cocktail.gif");
+    background-repeat: repeat-x;
+}
+
+aside#elixirs h1 {
+    color: black;
+    font-size: 150%;
+    font-weight: bold;
+    text-align: center;
+}

@@ -1,0 +1,15 @@
+section{
+    width: 50%;
+    border: 1px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+    float: left;
+}
+
+section:first-child {
+    padding-right: 5px;
+}
+
+section:last-child {
+    padding-left: 5px;
+}
