@@ -1,0 +1,53 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 3px;
+    background-color: white;
+}
+
+.block {
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+.block1 {
+    grid-area: 1 / 1 / 2 / 4;
+    background-color: #b52e68;
+}
+
+.block2 {
+    grid-area: 2 / 1 / 4 / 2;
+    background-color: #7773a6;
+}
+
+.block3 {
+    grid-area: 2 / 2;
+    background-color: #8296c5;
+}
+
+.block4 {
+    grid-area: 2 / 3;
+    background-color: #a0d0d9;
+}
+
+.block5 {
+    grid-area: 3 / 2 / 4 / 4;
+    background-color: #bd8bc9;
+}
+
+.block6 {
+    grid-area: 4 / 1 / 5 / 3;
+    background-color: #b52e68;
+}
+
+.block7 {
+    grid-area: 4 / 3;
+    background-color: #7773a6;
+}
+
+.block8 {
+    grid-area: 5 / 1 / 6 / 4;
+    background-color: #8296c5;
+}

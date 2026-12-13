@@ -1,0 +1,47 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.block {
+    background-color: cornflowerblue;
+    padding: 30px;
+}
+
+.block1 {
+    grid-area: 1 / 1;
+}
+
+.block2 {
+    grid-area: 1 / 5;
+}
+
+.block3 {
+    grid-area: 5 / 1;
+}
+
+.block4 {
+    grid-area: 5 / 5;
+}
+
+.block5 {
+    grid-area: 3 / 3;
+}
+
+.block6 {
+    grid-area: 2 / 3;
+}
+
+.block7 {
+    grid-area: 3 / 2;
+}
+
+.block8 {
+    grid-area: 3 / 4;
+}
+
+.block9 {
+    grid-area: 4 / 3;
+}
